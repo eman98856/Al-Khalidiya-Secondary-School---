@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مدرسة الخالدية الثانوية للبنات</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="script.js"></script>
+<style>
+body{
+  margin:0;
+  font-family:"Cairo", sans-serif;
+  background: linear-gradient(180deg,#2a8fb5,#5aa9e6);
+  color:#0b0b0b;
+}
+
+/* الهيدر */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background:rgba(0,0,0,0.3);
+}
+
+.logo{
+  font-weight:bold;
+}
+
+.logo img{
+  width:110px;
+  border-radius:10px;
+}
+
+nav a{
+  margin:0 10px;
+  color:#fff;
+  text-decoration:none;
+  font-size:14px;
+}
+
+/* القسم */
+.about{
+  padding:30px;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* 🔥 مربع النص */
+.hero{
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius:20px;
+  padding:25px;
+  margin-bottom:30px;
+  box-shadow:0 10px 40px rgba(0,0,0,0.4);
+}
+
+.hero h1{
+  text-align:center;
+  margin-bottom:15px;
+}
+
+.hero p{
+  line-height:2;
+  font-size:15px;
+  color:#e2e8f0;
+}
+
+/* الصور */
+.dogs-box{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.dogs-box img{
+  width:200px;
+  height:150px;
+  object-fit:cover;
+  border-radius:12px;
+  transition:.3s;
+}
+
+.dogs-box img:hover{
+  transform:scale(1.05);
+}
+
+/* زووم */
+.zoom-buttons{
+  position:fixed;
+  bottom:20px;
+  left:20px;
+}
+
+.zoom-buttons button{
+  padding:10px;
+  margin:5px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+    <header>
+
+                <div class="logo">مدرسة الخالدية الثانوية للبنات</div>
+        <div class="logo">
+ <img src="image/logo.jpeg" alt="logo">
+</div>
+      
+        </div>
+
+          <nav>
+
+          
+             <a id="nav-home" href="index.html">الرئيسية</a>
+            <a id="nav-packages" href="packages.html">التخصصات الاكاديمية</a>
+            <a id="nav-about" href="about.html">قصتنا</a>
+                <a  id="nav-t" href="t.html">الكادر التدريسي</a>
+            <a id="nav-faq" href="f.html">الاسئلة الشائعة</a>
+            <a id="nav-ads" href="advertisements.html">BTEC</a>
+        </nav>
+
+    </header>
+
+
+    <section class="advertisements">
+
+        <h1 id="ads-title">BTEC</h1>
+
+    
+<p>
+نظام BTEC هو نظام تعليمي بريطاني حديث يركز على التعليم العملي والتطبيقي بدل الاعتماد الكامل على الحفظ والدراسة النظرية.<br><br>
+
+يهدف هذا النظام إلى إعداد الطلاب بشكل حقيقي لسوق العمل، من خلال تنمية مهاراتهم العملية وقدرتهم على حل المشكلات والعمل ضمن فريق.<br><br>
+
+يعتمد نظام BTEC على التعلم من خلال المشاريع، الأبحاث، والعروض التقديمية، حيث يقوم الطالب بتنفيذ مهام واقعية تحاكي بيئة العمل الفعلية، مما يساعده على اكتساب خبرة مبكرة في المجال الذي يدرسه.<br><br>
+
+يتميز هذا النظام بأنه يقيّم الطالب بشكل مستمر طوال فترة الدراسة، وليس فقط من خلال امتحان نهائي، مما يعطي فرصة أفضل لإظهار قدراته وتطوير مستواه تدريجيًا.<br><br>
+
+كما يشجع على الإبداع والتفكير النقدي، ويعطي الطالب مساحة للتعبير عن أفكاره وتطبيق ما يتعلمه بطريقة عملية.<br><br>
+
+ويشمل نظام BTEC مجالات متعددة مثل تكنولوجيا المعلومات، إدارة الأعمال، التصميم، والهندسة، مما يتيح للطلاب اختيار التخصص الذي يناسب ميولهم وقدراتهم.<br><br>
+
+إضافةً إلى ذلك، يُعتبر نظام BTEC خيارًا مميزًا للطلاب الذين يفضلون التعلم التطبيقي واكتساب مهارات حياتية ومهنية حقيقية، حيث يساعدهم على بناء مستقبلهم سواء في سوق العمل مباشرة أو في إكمال دراستهم الجامعية.<br><br>
+
+كما أن هذا النظام معترف به في العديد من الدول، مما يمنح الطالب فرصًا أوسع للتعلم والعمل في المستقبل.
+</p>
+        
+     <style>
+.videos {
+  display: flex;
+  gap: 20px; /* مسافة بينهم */
+}
+</style>
+
+<section class="videos">
+
+  <video width="300" controls>
+    <source src="vedio/FDJ;.mp4" type="video/mp4">
+    متصفحك لا يدعم تشغيل الفيديو
+  </video>
+
+  <video width="300" controls>
+    <source src="vedio/الفيديو الاخير للبيتك.mp4" type="video/mp4">
+    متصفحك لا يدعم تشغيل الفيديو
+  </video>    
+</section>                                                                       
+  <video width="300" controls>
+    <source src="vedio/220.mp4" type="video/mp4">
+    متصفحك لا يدعم تشغيل الفيديو
+  </video>
+  </section>
+  <section class="videos">
+<video width="300" controls>
+    <source src="vedio/بيتك فيد.mp4" type="video/mp4">
+    متصفحك لا يدعم تشغيل الفيديو
+  </video>
+  <video width="300" controls>
+    <source src="vedio/دعم.mp4" type="video/mp4">
+    متصفحك لا يدعم تشغيل الفيديو
+  </video>
+</section>
+    </section>
+
+    <section class="facilities">
+
+        <h2 id="facilities-title">قسم التخصص التقني BTEC</h2>
+
+        <div class="grid">
+
+            <div class="box">
+                <img src="image/بيتك1.jpeg">
+             
+            </div>
+
+            <div class="box">
+                <img src="image/بيتك2.jfif">
+             
+            </div>
+
+            <div class="box">
+                <img src="image/بيتك3.jfif">
+                
+            </div>
+
+            <div class="box">
+                <img src="image/بيتك4.jfif">
+        
+            </div>
+
+            <div class="box">
+                <img src="image/بيتك5.jfif">
+            
+            </div>
+
+            <div class="box">
+                <img src="image/بيتك6.jfif">
+              
+            </div>
+
+            <div class="box">
+                <img src="image/بيتك7.jfif">
+  
+            </div>
+
+            <div class="box">
+                <img src="image/بيتك8.jfif">
+            
+            </div>
+              <div class="box">
+                <img src="image/بيتك9.jfif">
+                <h3 id="f8"></h3>
+            </div>
+             <div class="box">
+                <img src="image/بيتك10.jfif"
+                <h3 id="f5"></h3>
+            </div>
+             <div class="box">
+                <img src="image/بيتك11.jfif">
+                <h3 id="f5"></h3>
+            </div>
+             <div class="box">
+                <img src="image/دعم فني.jfif">
+                <h3 id="f5"></h3>
+            </div>
+              <div class="box">
+                <img src="image/دعم 1.jfif">
+                <h3 id="f5"></h3>
+            </div>
+              <div class="box">
+                <img src="image/دعم2.jfif">
+                <h3 id="f5"></h3>
+            </div>
+              <div class="box">
+                <img src="image/دعم 3.jfif">
+                <h3 id="f5"></h3>
+            </div>
+              <div class="box">
+                <img src="image/دعم4.jfif">
+                <h3 id="f5"></h3>
+            </div>
+             <div class="box">
+                <img src="image/الرام.jfif">
+                <h3 id="f5"></h3>
+            </div>
+             <div class="box">
+                <img src="image/دعممم.jfif">
+                <h3 id="f5"></h3>
+            </div>
+              <div class="box">
+                <img src="image/برضو دعم.jfif">
+                <h3 id="f5"></h3>
+            </div>
+              <div class="box">
+                <img src="image/دعم5.jfif">
+                <h3 id="f5"></h3>
+            </div>  <div class="box">
+                <img src="image/دعم6.jfif">
+                <h3 id="f5"></h3>
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <div class="zoom-buttons">
+
+        <button onclick="zoomIn()">+</button>
+
+        <button onclick="zoomOut()">-</button>
+
+    </div>
+
+
+    <footer>
+
+          مدرسةالخالديةالثانوية للبنات
+
+    </footer>
+
+</body>
+
+</html>
+<!-- مكتبة الأيقونات -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+
+.social{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.social a{
+  width:50px;
+  height:50px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:22px;
+  border-radius:50%;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+/* ألوان كل منصة */
+.facebook{ background:#1877f2; }
+.instagram{ background:#e4405f; }
+.twitter{ background:#1da1f2; }
+
+.social a:hover{
+  transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="social">
+
+  <a class="facebook" href="https://www.facebook.com/share/1CgGJqDvi4/" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+
+</div>
+
+</body>
+</html>

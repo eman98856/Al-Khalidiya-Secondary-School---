@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الأسئلة الشائعة | مدرسة الخالدية الثانوية للبنات</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+body{
+  margin:0;
+  font-family:"Cairo", sans-serif;
+  background: linear-gradient(180deg,#2a8fb5,#5aa9e6);
+  color:#0c0c0c;
+}
+
+/* الهيدر */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background:rgba(0,0,0,0.3);
+}
+
+.logo{
+  font-weight:bold;
+}
+
+.logo img{
+  width:110px;
+  border-radius:10px;
+}
+
+nav a{
+  margin:0 10px;
+  color:#fff;
+  text-decoration:none;
+  font-size:14px;
+}
+
+/* القسم */
+.about{
+  padding:30px;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* 🔥 مربع النص */
+.hero{
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius:20px;
+  padding:25px;
+  margin-bottom:30px;
+  box-shadow:0 10px 40px rgba(0,0,0,0.4);
+}
+
+.hero h1{
+  text-align:center;
+  margin-bottom:15px;
+}
+
+.hero p{
+  line-height:2;
+  font-size:15px;
+  color:#e2e8f0;
+}
+
+/* الصور */
+.dogs-box{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.dogs-box img{
+  width:200px;
+  height:150px;
+  object-fit:cover;
+  border-radius:12px;
+  transition:.3s;
+}
+
+.dogs-box img:hover{
+  transform:scale(1.05);
+}
+
+/* زووم */
+.zoom-buttons{
+  position:fixed;
+  bottom:20px;
+  left:20px;
+}
+
+.zoom-buttons button{
+  padding:10px;
+  margin:5px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+  <header>
+
+
+       <div class="logo">مدرسة الخالدية الثانوية للبنات</div>
+
+    <div class="logo">
+   <img src="image/logo.jpeg" alt="logo">
+    </div>
+
+    <nav>
+
+
+             <a id="nav-home" href="index.html">الرئيسية</a>
+            <a id="nav-packages" href="packages.html">التخصصات الاكاديمية</a>
+            <a id="nav-about" href="about.html">قصتنا</a>
+                <a  id="nav-t" href="t.html">الكادر التدريسي</a>
+            <a id="nav-faq" href="f.html">الاسئلة الشائعة</a>
+            <a id="nav-ads" href="advertisements.html">BTEC</a>
+
+        </nav>
+  </header>
+
+  <section class="faq-section">
+
+    <h2 class="faq-title" id="faq-title">الأسئلة الشائعة</h2>
+
+   <div class="faq-container">
+        
+  <details class="faq-item">
+    <summary id="faq-q4">اين تقع المدرسة وماهي ساعات الدوام الرسمي؟</summary>
+    <p id="faq-a4">
+      تقع المدرسة في منطقة الخالدية - حي الأمير علي، وتبدأ ساعات الدوام الرسمي من الساعة الثامنة صباحاً وحتى الساعة الرابعة مساءً، ضمن بيئة تعليمية منظمة وآمنة تدعم سير العملية التعليمية بكفاءة.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary id="faq-q1">ماهي التخصصات الاكاديمية المتوفره؟</summary>
+    <p id="faq-a1">
+      توفر المدرسة مجموعة من التخصصات الأكاديمية التي تلبي ميول الطلبة وطموحاتهم المستقبلية، وتشمل التخصص الصحي، والتخصص القانوني، والتخصص الهندسي، بما يساعد الطلبة على الاستعداد للدراسة الجامعية في هذه المجالات.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary id="faq-q2">ماهي التخصصات التقنية المتوفرة في المدرسة</summary>
+    <p id="faq-a2">
+      تقدم المدرسة تخصصات تقنية حديثة تواكب متطلبات العصر الرقمي، مثل تكنولوجيا المعلومات وإدارة الأعمال، حيث يتم التركيز على تنمية المهارات العملية والتطبيقية لدى الطلبة.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary id="faq-q3">ماهو نظام التعليم التقني</summary>
+    <p id="faq-a3">
+      تعتمد المدرسة نظام التعليم التقني (BTEC)، وهو نظام تعليمي بريطاني يركز على التعلم العملي والتطبيقي من خلال المشاريع والأنشطة، ويهدف إلى تأهيل الطلبة لسوق العمل أو لمواصلة دراستهم الجامعية بكفاءة عالية.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary id="faq-q4">هل تحتوي المدرسة على مختبرات علمية ومختبرات حاسوبية جديده؟</summary>
+    <p id="faq-a4">
+      نعم، تحتوي المدرسة على مختبرات علمية حديثة ومجهزة بأدوات وتجهيزات متطورة، بالإضافة إلى مختبرات حاسوبية متقدمة تدعم العملية التعليمية وتساعد الطلبة على اكتساب المهارات التقنية اللازمة.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary id="faq-q4">هل توفر المدرسة خدمات ارشاد مدرسي وتربوي</summary>
+    <p id="faq-a4">
+      نعم، توفر المدرسة خدمات إرشاد مدرسي وتربوي متكاملة تهدف إلى دعم الطلبة نفسياً وأكاديمياً، ومساعدتهم في اتخاذ القرارات المناسبة لمستقبلهم التعليمي والمهني.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary id="faq-q4">هل تستخدم المدرسة انظمة تعليم الكتروني؟</summary>
+    <p id="faq-a4">
+      نعم، تستخدم المدرسة أنظمة تعليم إلكتروني حديثة مثل منصة درسل ومنصة سراج ومنصة نحن، مما يسهل على الطلبة الوصول إلى المحتوى التعليمي والتفاعل مع المعلمين.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary id="faq-q4">هل يمكن للطلاب متابعة واجباتهم اونلاين؟</summary>
+    <p id="faq-a4">
+      نعم، يمكن للطلاب متابعة واجباتهم الدراسية بشكل إلكتروني من خلال منصة سراج، حيث تتيح لهم الوصول إلى الدروس والواجبات والتقييمات بكل سهولة.
+    </p>
+  </details>
+
+</div>
+  </section>
+
+  <div class="zoom-buttons">
+    <button onclick="zoomIn()">+</button>
+    <button onclick="zoomOut()">-</button>
+  </div>
+
+  <footer>
+       مدرسةالخالديةالثانوية للبنات
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+<!-- مكتبة الأيقونات -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+
+.social{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.social a{
+  width:50px;
+  height:50px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:22px;
+  border-radius:50%;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+/* ألوان كل منصة */
+.facebook{ background:#1877f2; }
+.instagram{ background:#e4405f; }
+.twitter{ background:#1da1f2; }
+
+.social a:hover{
+  transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="social">
+
+  <a class="facebook" href="https://www.facebook.com/share/1CgGJqDvi4/" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+ 
+
+</div>
+
+</body>
+</html>

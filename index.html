@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مدرسة الخالدية الثانوية للبنات</title>
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+body{
+  margin:0;
+  font-family:"Cairo", sans-serif;
+  background: linear-gradient(180deg,#2a8fb5,#5aa9e6);
+  color:#0d0c0c;
+}
+
+/* الهيدر */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background:rgba(0,0,0,0.3);
+}
+
+.logo{
+  font-weight:bold;
+}
+
+.logo img{
+  width:110px;
+  border-radius:10px;
+}
+
+nav a{
+  margin:0 10px;
+  color:#fff;
+  text-decoration:none;
+  font-size:14px;
+}
+
+/* القسم */
+.about{
+  padding:30px;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* 🔥 مربع النص */
+.hero{
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius:20px;
+  padding:25px;
+  margin-bottom:30px;
+  box-shadow:0 10px 40px rgba(0,0,0,0.4);
+}
+
+.hero h1{
+  text-align:center;
+  margin-bottom:15px;
+}
+
+.hero p{
+  line-height:2;
+  font-size:15px;
+  color:#1c1d1e;
+}
+
+/* الصور */
+.dogs-box{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.dogs-box img{
+  width:200px;
+  height:150px;
+  object-fit:cover;
+  border-radius:12px;
+  transition:.3s;
+}
+
+.dogs-box img:hover{
+  transform:scale(1.05);
+}
+
+/* زووم */
+.zoom-buttons{
+  position:fixed;
+  bottom:20px;
+  left:20px;
+}
+
+.zoom-buttons button{
+  padding:10px;
+  margin:5px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+</style>
+
+
+</head>
+
+<body>
+
+    <header>
+
+
+     
+
+   <div class="logo">مدرسة الخالدية الثانوية للبنات</div>
+
+        <div class="logo">
+            <img src="image/logo.jpeg" alt="logo">
+        </div>
+
+          <nav>
+
+
+             <a id="nav-home" href="index.html">الرئيسية</a>
+            <a id="nav-packages" href="packages.html">التخصصات الاكاديمية</a>
+            <a id="nav-about" href="about.html">قصتنا</a>
+                <a  id="nav-t" href="t.html">الكادر التدريسي</a>
+            <a id="nav-faq" href="f.html">الاسئلة الشائعة</a>
+            <a id="nav-ads" href="advertisements.html">BTEC</a>
+              
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="vedio/school.mp4" type="video/mp4">
+        </video>
+        
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1 id="hero-title">مدرسة الخالديةالثانوية للبنات</h1>
+
+            <p id="hero-text">💻 أكاديمي، تقني، إبداع مستمر</p>
+
+        </div>
+
+    </section>
+    <section class="videos">
+
+  <video controls>
+    <source src="vedio/01.mp4" type="video/mp4">
+    متصفحك لا يدعم تشغيل الفيديو
+  </video>
+    </section>
+
+    <section class="facilities">
+
+
+
+        <div class="grid">
+
+            <div class="box">
+                <img src="image/1.jpeg">
+                <h3 id="f1">تعلمنا معًا... وابتسامتنا هي أجمل إنجاز 🌸</h3>
+            </div>
+
+            <div class="box">
+                <img src="image/2.jfif">
+                <h3 id="f2">فرحتنا بالإنجاز تكبر مع كل خطوة نجاح 🎉</h3>
+            </div>
+
+            <div class="box">
+                <img src="image/3.jfif">
+                <h3 id="f3">لحظات فخر تجمعنا مع إنجازات طالباتنا 🌟</h3>
+            </div>
+
+            <div class="box">
+                <img src="image/4.jfif">
+                <h3 id="f4">زهرات  روضتنا الجميلات</h3>
+            </div>
+
+            <div class="box">
+                <img src="image/5.jfif">
+                <h3 id="f5">نحو مستقبل أفضل بالعلم والمعرفة ✨</h3>
+            </div>
+
+            <div class="box">
+                <img src="image/6.jfif">
+                <h3 id="f6">بيئة تعليمية مريحة تصنع الإبداع والنجاح 🌿</h3>
+            </div>
+
+            <div class="box">
+                <img src="image/7.jfif">
+                <h3 id="f7">سراج نظام اصطناعي تفاعلي</h3>
+            </div>
+
+            <div class="box">
+                <img src="image/8.jfif">
+                <h3 id="f8">كادرنا التعليمي ركيزة أساسية في بناء جيل متعلم ومتميز</h3>
+            </div>
+              <div class="box">
+                <img src="image/65105599-e766-47c3-aff7-b322985c5f63.jfif">
+                <h3 id="f8"></h3>
+            </div>
+             <div class="box">
+                <img src="image/dc362076.jfif"
+                <h3 id="f5"> </h3>
+            </div>
+             <div class="box">
+                <img src="image/0185.jfif">
+                <h3 id="f5"> </h3>
+            </div>
+             <div class="box">
+                <img src="image/b9a.jfif">
+                <h3 id="f5"> </h3>
+            </div>
+            
+
+        </div>
+
+    </section>
+
+    <div class="zoom-buttons">
+        <button onclick="zoomIn()">+</button>
+        <button onclick="zoomOut()">-</button>
+    </div>
+
+    <footer>
+        مدرسةالخالديةالثانوية للبنات
+    </footer>
+    <script src="script.js"></script>
+     
+</body>
+
+</html>
+<!-- مكتبة الأيقونات -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+
+.social{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.social a{
+  width:50px;
+  height:50px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:22px;
+  border-radius:50%;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+/* ألوان كل منصة */
+.facebook{ background:#1877f2; }
+.instagram{ background:#e4405f; }
+.twitter{ background:#1da1f2; }
+
+.social a:hover{
+  transform:scale(1.1);
+}
+</style>
+</head>
+<body>
+<div class="social">
+
+  <a class="facebook" href="https://www.facebook.com/share/1CgGJqDvi4/" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+</div>
+
+</body>
+</html>
